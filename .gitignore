@@ -3,7 +3,7 @@ __pycache__/
 *.pyc
 .pytest_cache/
 # Dockerfile dataset is not committed (per assignment)
-dockerfiles/
+/dockerfiles/
 # PyInstaller
 build/
 dist/

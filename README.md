@@ -6,9 +6,8 @@ The program compares two versions of the CIS Docker Benchmark. It finds which ke
 
 | Name | Banner ID | Email |
 |---|---|---|
-| TODO | TODO | TODO@auburn.edu |
-| TODO | TODO | TODO@auburn.edu |
-| TODO | TODO | TODO@auburn.edu |
+| Jonah Downing | 904288859 | jmd0178@auburn.edu |
+| Mason Boyd | 904287158 | mtb0111@auburn.edu |
 
 ## LLM used (Task-1)
 
