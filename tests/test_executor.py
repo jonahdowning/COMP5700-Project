@@ -37,6 +37,10 @@ def test_map_differences_to_rules(tmp_path):
 
     # Only non-Dockerfile CIS sections differ -> no Hadolint rule applies
     assert map_differences_to_rules("tls certificate", "tls certificate,2.6 Ensure TLS", out) == NO_MAPPING
+    # Keywords in a non-Dockerfile requirement are ignored too (5.18 is a runtime setting)
+    assert map_differences_to_rules(
+        NO_NAME_DIFF, "host devices not directly exposed,5.18 Ensure host devices are not exposed", out
+    ) == NO_MAPPING
     assert out.read_text().strip() == NO_MAPPING
 
     rules = map_differences_to_rules(

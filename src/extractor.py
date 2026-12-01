@@ -243,8 +243,24 @@ class GemmaGenerator:
 
 
 def normalize_kde_name(name: str) -> str:
+    """Reduce an LLM answer to a short lowercase noun phrase.
+
+    Gemma-1B often echoes the whole requirement ("Ensure that the X is set to Y");
+    keep just the subject X, plus any " - <path>" qualifier, so the same element
+    gets the same name in both documents.
+    """
     name = re.sub(r"[*_`\"']", "", name).strip().lower()
     name = re.sub(r"\s+", " ", name).strip(" .;,")
+    suffix = ""
+    qualifier = re.search(r"\s+-\s+(\S.*)$", name)
+    if qualifier:
+        suffix, name = " - " + qualifier.group(1), name[:qualifier.start()]
+    name = re.sub(r"^ensure\s+(that\s+)?", "", name)
+    name = re.sub(r"^(the|a|an|only)\s+", "", name)
+    name = re.sub(r"\s+(is|are|has been|have been|should be|must be)\b.*$", "", name)
+    name = (name.strip(" .;,") + suffix).strip()
+    if re.fullmatch(r"[\d.\s|:-]*", name):  # model echoed the id instead of a name
+        return ""
     return name[:80]
 
 

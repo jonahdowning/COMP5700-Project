@@ -1,0 +1,2 @@
+auditing - docker.sock
+auditing - docker.socket

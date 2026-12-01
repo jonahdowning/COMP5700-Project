@@ -90,6 +90,10 @@ def map_differences_to_rules(names_text: str, reqs_text: str,
         match = _CIS_ID.match(requirement.strip())
         if match:
             rules.update(CIS_TO_HADOLINT.get(match.group(1), []))
+        else:
+            # Bare names (no requirement) and non-Dockerfile CIS sections (1-3, 5-7) are
+            # never mapped; every name difference also appears with its requirement.
+            continue
         lowered = line.lower()
         for keyword, ids in KEYWORD_TO_HADOLINT.items():
             if keyword in lowered:

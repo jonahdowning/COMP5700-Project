@@ -1,0 +1,183 @@
+/etc/daemon.json file ownership
+/etc/docker registry certificate file ownership
+/etc/docker registry certificate file permissions
+/etc/docker registry certificate key file ownership
+/etc/docker registry certificate key file permissions
+/etc/docker registry socket file ownership
+/etc/docker socket file ownership
+/etc/docker socket file permissions
+/etc/sysconfig/docker socket file ownership
+/etc/sysconfig/docker socket file permissions
+apparmor/selinux configuration
+apparmor/selinux enable
+auditing - docker.sock
+auditing - docker.socket
+aufs storage driver disabled
+auto-lock
+auto-lock mode
+base device size check
+base device size not changed until needed
+bridge docker0
+bridge docker0 avoidance
+bridge docker0 not used
+ca certificate rotation
+ca certificates
+centralized and remote logging
+centralized and remote logging configured
+certificate rotation
+cgroup disabled
+cgroup limit used
+cgroup usage confirmed
+cgroup usage verified
+container
+container cpu priority
+container health check
+container health checked
+container health checks
+container kernel capabilities
+container memory usage limited
+container ports
+container privileged usage
+container privileges
+container privileges restricted
+container restricted from privileges
+container restrictions
+container root filesystem
+container root filesystem read-only
+container sprawl avoided
+container traffic binding
+container user creation
+containerd socket file ownership
+containerd socket file permissions
+containers from acquiring new privileges
+containers restricted from new privileges
+containers’ memory usage
+container’s root filesystem
+content trust enabled
+content trust enablement
+content trust for docker
+copy used
+copy used instead of add
+cpu priority set appropriately
+daemon-wide custom seccomp profile
+daemon-wide custom seccomp profile applied
+default cgroup usage confirmed
+default ulimit configuration
+default ulimit configured
+devicemapper storage driver
+docker allowed to make iptables changes
+docker allows iptables changes
+docker aufs driver
+docker aufs driver disabled
+docker client command authorization enabled
+docker daemon user
+docker devicemapper disabled
+docker devicemapper driver
+docker exec command
+docker exec commands restricted
+docker exec commands restricteduser
+docker exec privilege
+docker exec privileged
+docker exec root
+docker exec user=root
+docker insecure registries
+docker registry restrictions
+docker socket mounting
+docker socket not mounted
+docker tls authentication
+docker user management
+docker.service file ownership
+docker0
+encryption for docker swarm overlay
+encryption of docker swarm networks
+experimental feature avoidance
+experimental features disabled
+experimental features not implemented
+host devices not directly exposed
+host ipc namespace
+host ipc namespace not shared
+host network namespace
+host network namespace not shared
+host process namespace
+host process namespace not shared
+host system directory mounting
+host user namespaces shared
+host uts namespace
+host’s ipc namespace
+host’s network namespace
+host’s process namespace
+host’s uts namespace
+image scanning & rebuild
+image scanning and rebuilding
+image sprawl avoided
+image versioning
+incoming container traffic bound
+insecure registries
+insecure registries not used
+insecure registry usage
+latest image version used
+live restore
+logging level
+logging level info
+logging level setting
+management plane traffic
+memory usage for containers
+minimum manager nodes created
+mount propagation mode not shared
+needed ports only open in containers
+network traffic between containers
+network traffic between containers restricted
+network traffic restricted
+network traffic restriction
+node certificates
+on-failure container restart policy 5
+on-failure restart policy
+ownership set
+permissions 660+
+privileged container avoidance
+privileged ports mapped in containers
+root:root
+rotate key
+rotate node certificates
+run docker as non-root
+run the docker daemon as non-root
+secret management commands
+secret management commands used
+secrets storage
+secrets storage restriction
+secrets stored
+selinux enable
+selinux options
+selinux security
+selinux security options
+sensitive host system directories
+separate management plane traffic
+service binding
+signed artifacts validated
+signed artifacts validation
+socket ownership
+sshd
+sshd not run in containers
+sshd not run within containers
+swarm manager auto-lock
+swarm manager auto-lock key
+swarm manager auto-lock mode
+swarm mode disable
+swarm services bound to host
+tls authentication
+tls authentication configured
+tls docker daemon
+trusted base image usage
+ulimit override
+ulimit overwritten at runtime
+unnecessary package installation
+unnecessary package removal
+update instructions avoidance
+user created
+user creation
+user for the container
+user namespace support enabled
+userland proxy
+uts namespace
+uts namespace not shared
+‘on-failure’ container restart policy
