@@ -48,7 +48,7 @@ huggingface-cli login            # Gemma is gated: accept its license on Hugging
 
 The Dockerfile dataset is **not** included in this repository. Pass its folder with `--dockerfiles`. The folder is searched recursively.
 
-**With the binary** (built with PyInstaller, run inside the virtual environment above):
+**With the binary** (built with PyInstaller for macOS arm64, about 224 MB, so it is attached to the GitHub [Releases](https://github.com/jonahdowning/COMP5700-Project/releases) page instead of committed). Download it to `dist/comp5700`, run `chmod +x dist/comp5700`, then run it inside the virtual environment above. Hadolint must be on your PATH, and you must be logged in to Hugging Face. Each pair takes about 2–3 minutes the first time.
 
 ```bash
 ./dist/comp5700 docker-cis-v0.pdf docker-cis-v1.pdf --dockerfiles /path/to/dockerfiles

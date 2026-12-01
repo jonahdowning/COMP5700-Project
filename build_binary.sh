@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 pyinstaller --noconfirm --onefile --name comp5700 \
-  --collect-data transformers --copy-metadata transformers --copy-metadata tokenizers \
+  --collect-data transformers --collect-data kernels --copy-metadata transformers --copy-metadata tokenizers \
   --copy-metadata huggingface_hub --copy-metadata safetensors --copy-metadata accelerate \
   --copy-metadata torch --copy-metadata tqdm --copy-metadata regex \
   --copy-metadata packaging --copy-metadata filelock --copy-metadata numpy --copy-metadata pyyaml \

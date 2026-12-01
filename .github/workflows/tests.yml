@@ -24,7 +24,7 @@ jobs:
       # torch/transformers install is skipped here.
       - name: Install test dependencies
         run: |
-          grep -vE '^(torch|transformers|accelerate|huggingface_hub|pyinstaller)==' requirements.txt > ci-requirements.txt
+          grep -vE '^(torch|transformers|accelerate|huggingface_hub|kernels|pyinstaller)==' requirements.txt > ci-requirements.txt
           pip install -r ci-requirements.txt
 
       - name: Run test cases

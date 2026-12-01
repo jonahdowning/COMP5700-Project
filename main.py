@@ -67,4 +67,9 @@ def main(argv: list[str] | None = None) -> int:
 
 
 if __name__ == "__main__":
+    import multiprocessing
+
+    # Needed in the PyInstaller binary: helper processes started by torch would
+    # otherwise re-run main() without arguments.
+    multiprocessing.freeze_support()
     sys.exit(main())
