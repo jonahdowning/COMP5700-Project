@@ -1,0 +1,14 @@
+comp5700-venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Dockerfile dataset is not committed (per assignment)
+dockerfiles/
+# PyInstaller
+build/
+dist/
+*.spec
+# LLM response cache
+outputs/.llm_cache/
+.DS_Store
+ci-requirements.txt

@@ -1,0 +1,31 @@
+name: tests
+
+# Runs all Task-1/2/3 test cases whenever code reaches GitHub: every push
+# (including the commits a contributor later pulls) and every pull request
+# from a fork. GitHub cannot run anything on a local `git pull`, so these
+# triggers are the closest equivalent.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      # The tests replace Gemma and Hadolint with fakes, so the multi-GB
+      # torch/transformers install is skipped here.
+      - name: Install test dependencies
+        run: |
+          grep -vE '^(torch|transformers|accelerate|huggingface_hub|pyinstaller)==' requirements.txt > ci-requirements.txt
+          pip install -r ci-requirements.txt
+
+      - name: Run test cases
+        run: pytest -v
